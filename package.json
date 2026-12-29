@@ -1,0 +1,14 @@
+{
+  "name": "poo-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Toilet training game",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/play-through.js",
+    "screenshots": "node test/play-through.js --screenshots"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0"
+  }
+}
